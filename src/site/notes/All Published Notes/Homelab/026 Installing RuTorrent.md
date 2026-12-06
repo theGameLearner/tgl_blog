@@ -51,6 +51,9 @@ services:
 ```
 
 
+Next, we need to define the URL for the IP address so we update the caddy and corefile:
+- /apps/localDns/caddy/config/Caddyfile
+- /apps/localDns/coredns/Corefile
 
 
 

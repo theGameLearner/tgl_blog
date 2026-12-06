@@ -14,7 +14,7 @@ Services Running:
 - pastebin
 	- micro bin
 	- use memos
-- 
+- RuTorrent
 
 
 
@@ -55,6 +55,9 @@ All Services created and logs of them:
 - [[All Published Notes/Homelab/024 Serve a static website using caddy\|024 Serve a static website using caddy]]
 - [[All Published Notes/Homelab/025 Make a centralized clipboard dump\|025 Make a centralized clipboard dump]]
 - [[All Published Notes/Homelab/026 Installing RuTorrent\|026 Installing RuTorrent]]
+- [[All Published Notes/Homelab/027 Installing colibri\|027 Installing colibri]]
+- [[All Published Notes/Homelab/028 Installing llama server with Models\|028 Installing llama server with Models]]
+- 
 
 
 
